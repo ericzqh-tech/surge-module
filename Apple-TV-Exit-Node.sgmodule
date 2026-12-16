@@ -1,0 +1,13 @@
+#!name=Apple TV 出口
+#!desc=启用后，iPhone 的 TCP/UDP 流量经 Apple TV Tailscale Exit Node；停用后恢复原有 Surge 规则。
+
+[Rule]
+DOMAIN-SUFFIX,tailscale.com,DIRECT
+IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+OR,((PROTOCOL,TCP),(PROTOCOL,UDP)),Tailscale-Exit
+
+[Tailscale iphone-exit] #!IOS-ONLY
+interactive-login = true #!IOS-ONLY
+hostname = iphone-surge #!IOS-ONLY
+exit-node = 100.76.22.53 #!IOS-ONLY
+dns-server = 100.76.22.53 #!IOS-ONLY
