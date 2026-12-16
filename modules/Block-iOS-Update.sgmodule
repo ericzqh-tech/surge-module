@@ -1,5 +1,6 @@
 #!name=屏蔽 iOS 系统更新
 #!desc=屏蔽 Apple OTA 更新检测
+#!category=自用模块
 
 [Rule]
 DOMAIN,gdmf.apple.com,REJECT
