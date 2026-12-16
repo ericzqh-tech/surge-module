@@ -8,7 +8,7 @@
 
 用于 iPhone 上的 Surge，通过本地模块切换到 Apple TV 的 Tailscale Exit Node。
 
-[查看模块](modules/Apple-TV-Exit-Node.sgmodule) · [Raw](https://raw.githubusercontent.com/ericzqh-tech/surge-apple-tv-exit-node/main/modules/Apple-TV-Exit-Node.sgmodule)
+[查看模块](modules/Apple-TV-Exit-Node.sgmodule) · [Raw](https://raw.githubusercontent.com/ericzqh-tech/surge-module/main/modules/Apple-TV-Exit-Node.sgmodule)
 
 ### Block iOS Update
 
@@ -17,7 +17,7 @@
 - `DOMAIN,gdmf.apple.com,REJECT`
 - `DOMAIN,mesu.apple.com,REJECT`
 
-[查看模块](modules/Block-iOS-Update.sgmodule) · [Raw](https://raw.githubusercontent.com/ericzqh-tech/surge-apple-tv-exit-node/main/modules/Block-iOS-Update.sgmodule)
+[查看模块](modules/Block-iOS-Update.sgmodule) · [Raw](https://raw.githubusercontent.com/ericzqh-tech/surge-module/main/modules/Block-iOS-Update.sgmodule)
 
 ## 目录约定
 
