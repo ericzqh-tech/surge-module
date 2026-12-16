@@ -19,6 +19,16 @@
 
 [查看模块](modules/Block-iOS-Update.sgmodule) · [Raw](https://raw.githubusercontent.com/ericzqh-tech/surge-module/main/modules/Block-iOS-Update.sgmodule)
 
+### Apple AI
+
+托管 Apple Intelligence、Siri 及相关 Relay 域名规则。模块提供 `[Ruleset AppleAI]`，在主配置原规则位置引用：
+
+```ini
+RULE-SET,AppleAI,Proxies
+```
+
+[查看模块](modules/Apple-AI.sgmodule) · [Raw](https://raw.githubusercontent.com/ericzqh-tech/surge-module/main/modules/Apple-AI.sgmodule)
+
 ## 目录约定
 
 后续新增 Surge 模块统一放入 `modules/`，并在本 README 中登记用途和 Raw 地址。
