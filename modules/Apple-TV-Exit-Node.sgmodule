@@ -1,5 +1,6 @@
 #!name=Apple TV 出口
 #!desc=启用后，iPhone 的 TCP/UDP 流量经 Apple TV Tailscale Exit Node；停用后恢复原有 Surge 规则。
+#!category=自用模块
 
 [Rule]
 DOMAIN-SUFFIX,tailscale.com,DIRECT
