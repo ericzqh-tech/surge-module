@@ -5,9 +5,3 @@
 DOMAIN-SUFFIX,tailscale.com,DIRECT
 IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
 OR,((PROTOCOL,TCP),(PROTOCOL,UDP)),Tailscale-Exit
-
-[Tailscale iphone-exit] #!IOS-ONLY
-interactive-login = true #!IOS-ONLY
-hostname = iphone-surge #!IOS-ONLY
-exit-node = 100.76.22.53 #!IOS-ONLY
-dns-server = 100.76.22.53 #!IOS-ONLY
