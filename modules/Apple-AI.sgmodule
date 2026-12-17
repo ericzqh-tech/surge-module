@@ -3,15 +3,25 @@
 #!category=自用模块
 
 [Rule]
-# Apple Intelligence / Siri / AI
+# Private Cloud Compute
 DOMAIN,apple-relay.cloudflare.com,Proxies
 DOMAIN,apple-relay.fastly-edge.com,Proxies
 DOMAIN,cp4.cloudflare.com,Proxies
 DOMAIN,apple-relay.apple.com,Proxies
+
+# Siri / Dictation
 DOMAIN,guzzoni.apple.com,Proxies
+
+# Apple Search / Safari / Mail summaries
 DOMAIN-SUFFIX,smoot.apple.com,Proxies
+
+# Apple Intelligence Extension / ChatGPT
 DOMAIN,gspe1-ssl.ls.apple.com,Proxies
+
+# iCloud AI Gateway
 DOMAIN,gateway.icloud.com,Proxies
+
+# iCloud Private Relay
 DOMAIN,mask-api.icloud.com,Proxies
 DOMAIN,mask.icloud.com,Proxies
 DOMAIN,mask-h2.icloud.com,Proxies
