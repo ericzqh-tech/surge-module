@@ -1,8 +1,21 @@
 #!name=Apple TV 出口
-#!desc=启用后，iPhone 的 TCP/UDP 流量经 Apple TV Tailscale Exit Node；停用后恢复原有 Surge 规则。
+#!desc=国内及局域网流量直连，其余 TCP/UDP 流量经 Apple TV Tailscale Exit Node。
 #!category=自用模块
 
 [Rule]
 DOMAIN-SUFFIX,tailscale.com,DIRECT
 IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+DOMAIN-SUFFIX,qq.com,DIRECT
+DOMAIN-SUFFIX,wechat.com,DIRECT
+DOMAIN-SUFFIX,weixin.com,DIRECT
+DOMAIN-SUFFIX,qpic.cn,DIRECT
+DOMAIN-SUFFIX,qlogo.cn,DIRECT
+DOMAIN-SUFFIX,gtimg.cn,DIRECT
+DOMAIN-SUFFIX,gtimg.com,DIRECT
+DOMAIN-SUFFIX,tencent.com,DIRECT
+DOMAIN-SUFFIX,myqcloud.com,DIRECT
+RULE-SET,https://rawstatic.com/direct.list,DIRECT,update-interval=86400
+RULE-SET,https://rawstatic.com/nexitallyy/ProxyRules/main/Extra_CN_3.list,DIRECT,update-interval=86400
+GEOIP,CN,DIRECT
 OR,((PROTOCOL,TCP),(PROTOCOL,UDP)),Tailscale-Exit
