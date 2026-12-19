@@ -1,8 +1,8 @@
-# Surge Modules
+# Network Modules
 
-个人 Surge 模块合集。所有可直接导入 Surge 的模块统一放在 `modules/` 目录。
+个人网络工具模块合集。各客户端版本统一放在 `modules/` 目录。
 
-## 模块列表
+## Surge
 
 ### Apple TV Exit Node
 
@@ -29,6 +29,22 @@ RULE-SET,AppleAI,Proxies
 
 [查看模块](modules/Apple-AI.sgmodule) · [Raw](https://raw.githubusercontent.com/ericzqh-tech/surge-module/main/modules/Apple-AI.sgmodule)
 
+## Shadowrocket
+
+### Block iOS Update
+
+屏蔽 Apple OTA 更新检测。
+
+[查看模块](modules/Block-iOS-Update-Shadowrocket.sgmodule) · [Raw](https://raw.githubusercontent.com/ericzqh-tech/surge-module/main/modules/Block-iOS-Update-Shadowrocket.sgmodule)
+
+## Stash
+
+### Block iOS Update
+
+Stash 原生 YAML 覆写文件，屏蔽 Apple OTA 更新检测。
+
+[查看模块](modules/Block-iOS-Update-Stash.stoverride) · [Raw](https://raw.githubusercontent.com/ericzqh-tech/surge-module/main/modules/Block-iOS-Update-Stash.stoverride)
+
 ## 目录约定
 
-后续新增 Surge 模块统一放入 `modules/`，并在本 README 中登记用途和 Raw 地址。
+新增模块按客户端原生格式放入 `modules/`，并在本 README 中登记用途和 Raw 地址。
