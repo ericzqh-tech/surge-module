@@ -29,12 +29,6 @@ RULE-SET,AppleAI,Proxies
 
 [查看模块](modules/Apple-AI.sgmodule) · [Raw](https://raw.githubusercontent.com/ericzqh-tech/surge-module/main/modules/Apple-AI.sgmodule)
 
-### Banking Apps Skip Proxy
-
-建设银行、交通银行、买单吧、长沙银行跳过代理接管，采用 Surge `skip-proxy` 设置。
-
-[查看模块](modules/Banking-Skip-Proxy.sgmodule) · [Raw](https://raw.githubusercontent.com/ericzqh-tech/surge-module/main/modules/Banking-Skip-Proxy.sgmodule)
-
 ## Shadowrocket
 
 ### Block iOS Update
