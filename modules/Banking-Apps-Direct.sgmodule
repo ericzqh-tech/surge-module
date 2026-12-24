@@ -1,0 +1,16 @@
+#!name=Banking-Apps-Direct
+#!desc=建设银行、交通银行、买单吧、长沙银行官方域名直连（基础版）
+#!author=Eric
+
+[Rule]
+# 中国建设银行
+DOMAIN-SUFFIX,ccb.com,DIRECT
+DOMAIN-SUFFIX,ccb.cn,DIRECT
+
+# 交通银行 / 买单吧
+DOMAIN-SUFFIX,bankcomm.com,DIRECT
+DOMAIN-SUFFIX,bankcomm.cn,DIRECT
+
+# 长沙银行
+DOMAIN-SUFFIX,cscb.cn,DIRECT
+DOMAIN-SUFFIX,bankofchangsha.com,DIRECT
