@@ -1,0 +1,6 @@
+#!name=Banking Apps Skip Proxy
+#!desc=建设银行、交通银行、买单吧、长沙银行跳过代理检测
+#!author=Eric
+
+[General]
+skip-proxy = %APPEND% *.ccb.com,*.ccb.cn,*.bankcomm.com,*.bankcomm.cn,*.cscb.cn,*.bankofchangsha.com
